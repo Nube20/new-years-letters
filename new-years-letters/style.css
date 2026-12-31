@@ -1,0 +1,604 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap');
+
+/* ==========================
+   CONFIGURACIÓN GENERAL
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --night: #080f25;
+    --night-light: #111d3b;
+    --gold: #d9bd7c;
+    --gold-light: #f0dfad;
+    --cream: #f8f0df;
+    --text: #eeeaf5;
+    --muted: #b7b6c9;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Nunito', sans-serif;
+    color: var(--text);
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            #26345b 0%,
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 80% 80%,
+            #19264b 0%,
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            var(--night),
+            #101a36,
+            #080f25
+        );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+    overflow-x: hidden;
+}
+
+/* ==========================
+   CONTENEDOR PRINCIPAL
+========================== */
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    min-height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ==========================
+   PANTALLAS
+========================== */
+
+.screen {
+    width: 100%;
+    text-align: center;
+
+    padding: 45px 30px;
+
+    animation: appear 1s ease;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ==========================
+   ESTRELLAS
+========================== */
+
+.stars {
+    color: var(--gold);
+    font-size: 35px;
+    letter-spacing: 15px;
+
+    margin-bottom: 30px;
+
+    animation: twinkle 3s infinite ease-in-out;
+}
+
+/* ==========================
+   BIENVENIDA
+========================== */
+
+.subtitle {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(42px, 8vw, 65px);
+    font-weight: 500;
+    line-height: 1.1;
+
+    color: var(--cream);
+
+    margin-bottom: 25px;
+}
+
+.description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+
+    max-width: 350px;
+    margin: 0 auto 35px;
+}
+
+/* ==========================
+   BOTONES
+========================== */
+
+button {
+    font-family: 'Nunito', sans-serif;
+
+    background: transparent;
+    color: var(--gold-light);
+
+    border: 1px solid var(--gold);
+
+    padding: 14px 30px;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: var(--gold);
+    color: var(--night);
+
+    box-shadow: 0 0 25px rgba(217, 189, 124, 0.25);
+
+    transform: translateY(-3px);
+}
+
+/* ==========================
+   TEXTO INFERIOR
+========================== */
+
+.footer-text {
+    color: #8589a2;
+    font-size: 11px;
+
+    margin-top: 55px;
+    letter-spacing: 2px;
+}
+
+/* ==========================
+   INICIO DE SESIÓN
+========================== */
+
+#login-screen h2,
+#letter-screen h2 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 45px;
+    font-weight: 500;
+
+    color: var(--cream);
+    margin-bottom: 12px;
+}
+
+#login-screen > p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+#login-form {
+    max-width: 350px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+#login-form label {
+    color: var(--gold-light);
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+#login-form input {
+    background: rgba(255, 255, 255, 0.06);
+
+    border: 1px solid rgba(217, 189, 124, 0.35);
+    border-radius: 10px;
+
+    padding: 14px;
+
+    color: white;
+    font-family: 'Nunito', sans-serif;
+
+    margin-bottom: 20px;
+    outline: none;
+
+    transition: border 0.3s ease;
+}
+
+#login-form input:focus {
+    border-color: var(--gold);
+}
+
+#login-form input::placeholder {
+    color: #888da5;
+}
+
+#login-form button {
+    margin-top: 10px;
+}
+
+#error-message {
+    color: #f0a5a5;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* ==========================
+   CARTA
+========================== */
+
+.letter {
+    background: var(--cream);
+    color: #403a39;
+
+    padding: 40px 35px;
+
+    margin: 30px auto 0;
+
+    max-width: 480px;
+
+    border-radius: 4px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.25),
+        inset 0 0 25px rgba(120, 90, 50, 0.08);
+
+    text-align: left;
+}
+
+.letter p {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 19px;
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+}
+
+#letter-signature {
+    text-align: right;
+    font-style: italic;
+}
+
+/* ==========================
+   ANIMACIONES
+========================== */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.6;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.08);
+    }
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .screen {
+        padding: 30px 15px;
+    }
+
+    h1 {
+        font-size: 43px;
+    }
+
+    .letter {
+        padding: 30px 22px;
+    }
+
+    .letter p {
+        font-size: 17px;
+    }
+
+}
+
+#letter-message {
+    white-space: pre-line;
+}
+
+
+/* ==============================
+   SOBRE DE AÑO NUEVO
+============================== */
+
+.envelope-instruction {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 15px 0 30px;
+}
+
+.envelope-button {
+    border: none;
+    background: transparent;
+    padding: 15px;
+    width: 100%;
+    max-width: 320px;
+    color: var(--gold-light);
+}
+
+.envelope-button:hover {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    transform: none;
+}
+
+.envelope {
+    position: relative;
+    width: 250px;
+    height: 165px;
+    margin: auto;
+
+    background: #24365c;
+    border: 1px solid var(--gold);
+
+    border-radius: 5px;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+
+    perspective: 700px;
+}
+
+/* Papel dentro del sobre */
+
+.envelope-paper {
+    position: absolute;
+    z-index: 1;
+
+    width: 85%;
+    height: 135px;
+
+    left: 7.5%;
+    bottom: 5px;
+
+    background: var(--cream);
+    color: #403a39;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    font-style: italic;
+
+    transition: transform 1s ease;
+}
+
+/* Parte frontal del sobre */
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+
+    background: #1b2b4d;
+
+    clip-path: polygon(
+        0 0,
+        50% 60%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+/* Solapa triangular */
+
+.envelope-flap {
+    position: absolute;
+    z-index: 4;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 85px;
+
+    background: #30466e;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        50% 100%
+    );
+
+    transform-origin: top center;
+
+    transition:
+        transform 0.8s ease,
+        z-index 0.1s 0.4s;
+}
+
+/* Sello dorado */
+
+.wax-seal {
+    position: absolute;
+    z-index: 5;
+
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #f0dfad,
+        #a98642
+    );
+
+    color: #26304b;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 22px;
+
+    left: 50%;
+    top: 55%;
+
+    transform: translate(-50%, -50%);
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+
+    transition: opacity 0.4s ease;
+}
+
+/* Texto de invitación */
+
+.open-text {
+    display: block;
+    margin-top: 22px;
+
+    font-size: 13px;
+    letter-spacing: 1px;
+
+    color: var(--gold-light);
+}
+
+/* ==============================
+   ANIMACIÓN DE APERTURA
+============================== */
+
+.envelope-button.opened {
+    pointer-events: none;
+}
+
+.envelope-button.opened .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 0;
+}
+
+.envelope-button.opened .envelope-paper {
+    transform: translateY(-105px);
+}
+
+.envelope-button.opened .wax-seal {
+    opacity: 0;
+}
+
+.envelope-button.opened .open-text {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* ==============================
+   APARICIÓN DE LA CARTA
+============================== */
+
+#letter-content {
+    animation: letterReveal 1.2s ease both;
+}
+
+.letter-decoration {
+    text-align: center;
+    color: #ae925b;
+    letter-spacing: 8px;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+#letter-content h2 {
+    color: #403a39;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+@keyframes letterReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Ajustes para celulares */
+
+@media (max-width: 480px) {
+
+    .envelope {
+        width: 220px;
+        height: 145px;
+    }
+
+    .envelope-button.opened .envelope-paper {
+        transform: translateY(-90px);
+    }
+
+}
+
+#letter-screen {
+    position: relative;
+}
+
+.logout-button {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.25rem;
+    padding: 0.65rem 1rem;
+    border: 1px solid rgba(226, 194, 125, 0.55);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #f3dfb2;
+    font: inherit;
+    cursor: pointer;
+    z-index: 10;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.logout-button:hover {
+    background: rgba(255, 255, 255, 0.12);
+    transform: translateY(-1px);
+}

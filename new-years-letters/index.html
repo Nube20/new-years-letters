@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A little letter for you ✦</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Pantalla de bienvenida -->
+        <section id="welcome-screen" class="screen">
+
+            <div class="stars">✦ · ˚ ✧ · ✦</div>
+
+            <p class="subtitle">A LITTLE SOMETHING FOR YOU</p>
+
+            <h1>
+                A new year,<br>
+                a little letter...
+            </h1>
+
+            <p class="description">
+                Hay algunas palabras que preparé
+                especialmente para ti.
+            </p>
+
+            <button id="start-button">
+                Descubrir mi carta ♡
+            </button>
+
+            <p class="footer-text">
+                Made with love · 2027
+            </p>
+
+        </section>
+
+        <!-- Pantalla de inicio de sesión -->
+        <section id="login-screen" class="screen hidden">
+
+            <h2>¡Hola! ✧</h2>
+
+            <p>Ingresa tus datos para continuar.</p>
+
+            <form id="login-form">
+
+                <label for="username">Nombre de usuario</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Tu usuario"
+                    required
+                >
+
+                <label for="password">Contraseña</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Tu contraseña"
+                    required
+                >
+
+                <button type="submit">Entrar ♡</button>
+
+                <p id="error-message"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Aquí aparecerá la carta -->
+
+        <!-- Pantalla de la carta -->
+        <section id="letter-screen" class="screen hidden">
+
+            <button
+                id="logout-button"
+                type="button"
+                class="logout-button">
+                Cerrar sesión
+            </button>
+
+            <div class="stars">✧ · ✦ · ˚ ✧</div>
+
+            <p class="subtitle">A LITTLE MESSAGE FOR YOU</p>
+
+            <h2>Una pequeña sorpresa...</h2>
+
+            <p class="envelope-instruction">
+                He preparado algo especial para ti.
+            </p>
+
+            <!-- SOBRE -->
+            <button
+                id="envelope-button"
+                class="envelope-button"
+                type="button"
+                aria-label="Abrir tu carta"
+            >
+
+                <div class="envelope">
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-paper">
+                        <span>Para ti ♡</span>
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="wax-seal">✦</div>
+
+                </div>
+
+                <span class="open-text">Pulsa para abrir ♡</span>
+
+            </button>
+
+            <!-- CARTA PERSONALIZADA -->
+            <article id="letter-content" class="letter hidden">
+
+                <div class="letter-decoration">✧ · ˚ ✦ · ˚ ✧</div>
+
+                <h2>¡Feliz Año Nuevo!</h2>
+
+                <p id="letter-greeting"></p>
+
+                <p id="letter-message"></p>
+
+                <p id="letter-signature"></p>
+
+                <div class="letter-decoration">♡</div>
+
+            </article>
+
+        </section>
+
+
+    </main>
+
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>
