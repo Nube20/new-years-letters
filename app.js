@@ -66,7 +66,7 @@ const usernameToEmail = {
     sebas: "sebas@letters.example.com",
     iris: "iris@letters.example.com",
     gise: "gise@letters.example.com",
-    mari: "mari@letters.ezample.com",
+    mari: "mari@letters.example.com",
     lalo: "lalo@letters.example.com",
     martin: "martin@letters.example.com"
 };
