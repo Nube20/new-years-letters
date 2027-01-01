@@ -54,7 +54,21 @@ const db = getFirestore(app, "default");
 
 const usernameToEmail = {
     invitado1: "maria@letters.example.com",
-    invitado2: "daniel@letters.example.com"
+    invitado2: "daniel@letters.example.com",
+    mama: "mama@letters.example.com",
+    papa: "papa@letters.example.com",
+    ingrid: "ingrid@letters.example.com",
+    luis: "luis@letters.example.com",
+    javi: "javi@letters.example.com",
+    jenn: "jenn@letters.example.com",
+    diana: "diana@letters.example.com",
+    emi: "emi@letters.example.com",
+    sebas: "sebas@letters.example.com",
+    iris: "iris@letters.example.com",
+    gise: "gise@letters.example.com",
+    mari: "mari@letters.ezample.com",
+    lalo: "lalo@letters.example.com",
+    martin: "martin@letters.example.com"
 };
 
 
